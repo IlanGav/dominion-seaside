@@ -1,8 +1,10 @@
 # Dominion: Seaside, in Java
 
+![A game in progress: the supply of Seaside cards, a player playing Smugglers, and the game log](docs/screenshot.jpg)
+
 An implementation of the rules of the deck-building card game *Dominion* with its *Seaside* expansion, written in Java during my second semester at IUT Montpellier-Sète (SAÉ S2.01, *Object-oriented development*, March–April 2026).
 
-The skeleton (class outlines, test suite, websocket bridge to a browser interface) was provided by the teaching team; the game logic is ours. *Dominion* is a game by Donald X. Vaccarino published by Rio Grande Games; this is a non-commercial student exercise, and no card artwork is included in this repository.
+The skeleton (class outlines, test suite, websocket bridge to a browser interface) was provided by the teaching team; the game logic is ours. *Dominion* is a game by Donald X. Vaccarino published by Rio Grande Games; this is a non-commercial student exercise. The card artwork visible in the screenshot belongs to Rio Grande Games; no card images are included in the code.
 
 ## What it does
 
