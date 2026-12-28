@@ -1,5 +1,7 @@
 # Dominion: Seaside, in Java
 
+> Part of my portfolio: [ilangav.github.io](https://ilangav.github.io/projects/dominion.html)
+
 ![A game in progress: the supply of Seaside cards, a player playing Smugglers, and the game log](docs/screenshot.jpg)
 
 An implementation of the rules of the deck-building card game *Dominion* with its *Seaside* expansion, written in Java during my second semester at IUT Montpellier-Sète (SAÉ S2.01, *Object-oriented development*, March–April 2026).
